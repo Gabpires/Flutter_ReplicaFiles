@@ -1,2 +1,2 @@
 # Flutter_ReplicaFiles
-Repósitorio de réplica do files com flutter
+Repositório de reprodução de visual do aplicativo files do Google desenvolvido em Flutter
